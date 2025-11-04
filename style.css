@@ -1,0 +1,549 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+h1, h2, h3 {
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+
+.btn-primary {
+    background-color: #121212;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary:hover {
+    background-color: #333;
+}
+
+
+header {
+    background-color: white;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #333;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #666;
+}
+
+.contact a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.contact a:hover {
+    color: #666;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    padding: 80px 0;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #121212;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+
+.hero-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #666;
+}
+
+.hero-images {
+    display: flex;
+    gap: 20px;
+   
+}
+
+.hero-images img {
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    object-fit: cover;
+}
+
+.small-image {
+    width: 400px;
+    height: 500px;
+}
+
+.large-image {
+    width: 600px;
+    height: 500px;
+}
+
+
+.experience-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.experience-section .container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+.experience-text {
+    flex: 1;
+    max-width: 500px;
+}
+
+.experience-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #121212;
+}
+
+.experience-text p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #666;
+}
+
+.experience-stats {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.stat-item {
+    text-align: center;
+    padding: 20px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    background: white;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.stat-item span {
+    display: block;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #121212;
+}
+
+.stat-item p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+
+.how-we-work-section {
+    padding: 80px 0;
+    background-color: #f5f5f5;
+}
+
+.how-we-work-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #121212;
+}
+
+.work-process {
+    display: flex;
+    gap: 40px;
+}
+
+.process-note {
+    flex: 0 0 300px;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.process-note p {
+    font-size: 14px;
+    color: #666;
+}
+
+.process-steps {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.step {
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.step h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #121212;
+}
+
+.step p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+.projects-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.projects-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #121212;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.project-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.project-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+.reviews-section {
+    padding: 80px 0;
+    background-color: #f5f5f5;
+}
+
+.reviews-section h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+    color: #121212;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.review-card {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+.review-card .quote {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 48px;
+    color: #ddd;
+    font-family: serif;
+}
+
+.review-card h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #121212;
+}
+
+.review-card p {
+    font-size: 14px;
+    color: #666;
+}
+
+
+.contact-section {
+    padding: 80px 0;
+    background-color: white;
+}
+
+.contact-section .container {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.contact-image {
+    flex: 1;
+}
+
+.contact-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.contact-form {
+    flex: 1;
+    max-width: 500px;
+}
+
+.contact-form h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: #121212;
+}
+
+.contact-form p {
+    margin-bottom: 20px;
+    font-size: 16px;
+    color: #666;
+}
+
+.contact-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.contact-form button[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background: #121212;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.contact-form button[type="submit"]:hover {
+    background: #333;
+}
+
+.app-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.app-buttons img {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+footer {
+    background-color: white;
+    padding: 40px 0 20px;
+    border-top: 1px solid #eee;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 30px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+
+@media (max-width: 768px) {
+    .hero {
+        flex-direction: column;
+        padding: 60px 0;
+    }
+
+    .hero-content {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero-images {
+        flex-direction: column;
+    }
+
+    .experience-section .container {
+        flex-direction: column;
+    }
+
+    .experience-text {
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .experience-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .work-process {
+        flex-direction: column;
+    }
+
+    .process-note {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .reviews-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-section .container {
+        flex-direction: column;
+    }
+
+    .contact-image {
+        width: 100%;
+    }
+
+    .contact-form {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .btn-primary {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    .experience-text h2 {
+        font-size: 24px;
+    }
+
+    .stat-item span {
+        font-size: 20px;
+    }
+
+    .how-we-work-section h2 {
+        font-size: 24px;
+    }
+
+    .projects-section h2 {
+        font-size: 24px;
+    }
+
+    .reviews-section h2 {
+        font-size: 24px;
+    }
+
+    .contact-form h2 {
+        font-size: 24px;
+    }
+}
